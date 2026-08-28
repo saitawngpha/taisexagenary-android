@@ -7,10 +7,34 @@ Ahom (India), Thailand, Laos, and Tai Dam (Vietnam)**.
 
 > 2026 = **rai-sanga** — the *Fire Horse* (丙午), the 43rd of 60.
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.pld3v.taisexagenary">
+    <img src="play_store_assets/final/feature-graphic-1024x500.png" alt="Tai Sexagenary — on Google Play" width="820">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.pld3v.taisexagenary"><b>▶ Get it on Google Play</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/saitawngpha/lakni-calendar"><b>Research &amp; calculators: lakni-calendar</b></a>
+</p>
+
 Built to the [Android Kotlin Enterprise skill](../SKILL_android.md): MVVM + Clean
 Architecture, **Koin** DI, **Voyager** navigation + ScreenModels, **StateFlow**, and
 **DataStore** for the one persisted setting. No networking or database — the whole app is
 pure on-device calendar math — so Retrofit/Room are intentionally not used.
+
+## Screenshots
+
+<p align="center">
+  <img src="play_store_assets/final/01-discover-your-tai-year.png" alt="Tai New Year" width="30%">
+  <img src="play_store_assets/final/02-decode-the-60-year-cycle.png" alt="Tai Year across traditions" width="30%">
+  <img src="play_store_assets/final/03-calculate-with-lak-jeng.png" alt="Lak Jeng" width="30%">
+  <br><br>
+  <img src="play_store_assets/final/04-explore-lak-ni-calendar.png" alt="Lak-Ni" width="30%">
+  <img src="play_store_assets/final/05-see-all-60-terms.png" alt="The 60 Cycle" width="30%">
+  <img src="play_store_assets/final/06-connect-eras-and-new-years.png" alt="Sakkaraj eras" width="30%">
+</p>
 
 ## Screens (side-menu navigation)
 
@@ -43,3 +67,14 @@ how a year is *displayed* (BE = CE + 543), never which term you land on.
 ```
 
 Requires an Android SDK (`local.properties` → `sdk.dir`). Debug and Release both build clean.
+
+## Research & credits
+
+The calendar engines are faithful ports of the open-source
+**[lakni-calendar](https://github.com/saitawngpha/lakni-calendar)** research toolkit
+(Tai Ahom & Shan calendar methods — `lak_ni.py`, `lak_jeng.py`, `sakkaraj.py`), verified
+on device against its published anchors. Data and structure adapted from *The Sexagenary
+(60-Year) Cycle in the Tai Formula*, comparative research across Vietnam, Laos, Thailand,
+India (Ahom) and China.
+
+Published on Google Play as **[Tai Sexagenary](https://play.google.com/store/apps/details?id=com.pld3v.taisexagenary)**.
