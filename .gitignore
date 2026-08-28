@@ -1,0 +1,16 @@
+# Gradle / build
+.gradle/
+build/
+app/build/
+captures/
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+# Local config & secrets
+local.properties
+keystore.jks
+signing.properties
+*.keystore
+# Logs
+*.log

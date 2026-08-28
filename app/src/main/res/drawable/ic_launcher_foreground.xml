@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Concentric ring evoking the 60-cycle wheel -->
+    <path android:strokeColor="#DBAD57" android:strokeWidth="2.4" android:fillColor="#00000000"
+        android:pathData="M54,30 a24,24 0 1,0 0.01,0" />
+    <path android:strokeColor="#8A6D2E" android:strokeWidth="1.2" android:fillColor="#00000000"
+        android:pathData="M54,36 a18,18 0 1,0 0.01,0" />
+    <!-- Stylised stem tick marks -->
+    <path android:fillColor="#DBAD57" android:pathData="M53,26 h2 v6 h-2 z" />
+    <path android:fillColor="#DBAD57" android:pathData="M53,76 h2 v6 h-2 z" />
+    <path android:fillColor="#DBAD57" android:pathData="M26,53 h6 v2 h-6 z" />
+    <path android:fillColor="#DBAD57" android:pathData="M76,53 h6 v2 h-6 z" />
+    <path android:fillColor="#DBAD57" android:pathData="M54,48 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>
